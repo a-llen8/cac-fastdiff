@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+data/
+*.log
+.pytest_cache/
+results/*/fid_ref.npz
+.venv/
+venv/
